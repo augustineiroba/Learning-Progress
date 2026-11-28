@@ -4,25 +4,87 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Augustine's Profile Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Science+Gothic:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap" rel="stylesheet">
 </head>
-<body style="font-family: Arial, sans-serif; text-align: center; background-color: #000000; padding: 20px; font-size: 20px; color: #ffffff;">
-    <h1>Welcome to Augustine's Profile Page</h1>
-    <img src="https://scontent.flos2-2.fna.fbcdn.net/v/t39.30808-6/457747345_961090626031225_6603793589954257237_n.jpg?stp=dst-jpg_tt6&cstp=mx955x960&ctp=s955x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=B6LRcSyyRfoQ7kNvwF8BzQQ&_nc_oc=AdpERnqsJzQ7bBV7VRetglWITNKgaew93AveHBQePHNR1Mz2rHkwTu-4aRfakEPMFJs&_nc_zt=23&_nc_ht=scontent.flos2-2.fna&_nc_gid=gMtGiLptvwhwXE_Ke9CasQ&_nc_ss=7b2a8&oh=00_AQTTvqxoY13Tc7YdwcO_Tvn9LmhVu353BFa7N8BBliSu5w&oe=6AFE323C" 
+
+<body style="font-family: 'Roboto Slab', serif; align-items: center; text-align: center; margin: 0; padding: 0;">
+    <header style="font-family: 'Science Gothic', sans-serif;">
+        <h1>Welcome to Augustine's Profile Page</h1>
+    </header>
+    
+    <nav style="display: flex; justify-content: space-between; align-items: center; padding: 10px; background-color: #f0f0f0;">
+
+        <ul style="font-family: 'Science Gothic', sans-serif; list-style-type: none; padding: 0; margin: 0;">
+            <li style="display: inline-block; margin: 0 10px;"><a href="index.html">Home</a></li>
+            <li style="display: inline-block; margin: 0 10px;"><a href="#about me">About</a></li>
+            <li style="display: inline-block; margin: 0 10px;"><a href="#my interests">Portfolio</a></li>
+            <li style="display: inline-block; margin: 0 10px;"><a href="#contact">Contact</a></li>
+        </ul>
+        <form>
+            <input type="search" placeholder="Search..." style="font-family: 'Roboto Slab', serif;">
+            <input type="submit" value="Search" style="font-family: 'Roboto Slab', serif;">
+        </form>
+    </nav>
+    <img src="https://scontent.flos2-2.fna.fbcdn.net/v/t39.30808-6/457747345_961090626031225_6603793589954257237_n.jpg?stp=dst-jpg_tt6&cstp=mx955x960&ctp=s955x960&_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=pqm5oFbJ5PMQ7kNvwFJkbnW&_nc_oc=AdrcFvjnDpO6Vwagp4F1PYXpppWhK5XmVJIwSE7A4KqlZuD5ckB6_JBBOf3DAs3QmII&_nc_zt=23&_nc_ht=scontent.flos2-2.fna&_nc_gid=8komtTtv4NJ4tFYk0uPK-A&_nc_ss=7b3a8&oh=00_AQVpykIVyEHPF1rj7hQR9UVRbjgk_JAB4-TfBZ1yOx6QWw&oe=6B0F1D7C" 
     alt="Profile Picture"
-    width="500" height="500">
-    <p>Hi, I'm Augustine! I'm a web developer and I love creating interactive 
-        <br> websites. I enjoy solving problems and learning new technologies. I'm always
-        <br> looking for ways to improve my skills and stay up-to-date with the latest
-        <br> trends in web development. I'm passionate about creating user-friendly and
-        <br> visually appealing websites. I used to work as a graphic designer before
-        <br> transitioning to web development.</p>
-    <ul>
-        <li style="display: inline-block; margin: 0 10px;">Web Development</li>
-        <li style="display: inline-block; margin: 0 10px;">Graphic Design</li>
-        <li style="display: inline-block; margin: 0 10px;">UI/UX Design</li>
-        <li style="display: inline-block; margin: 0 10px;">Problem Solving</li>
-    </ul>
-    <a href="https://www.facebook.com/profile.php?id=61589207414876" target="_blank" title="Connect with me on Facebook" style="display: block; text-align: center; margin-top: 20px;">Connect with me on Facebook</a>
-    <a href="https://github.com/augustineiroba" target="_blank" title="Lets head to Github" style="display: block; text-align: center; margin-top: 10px;">Connect with me on Github</a>
+    width="500" height="500"
+    border="5" style="border-color: #ffffff; border-style: solid; border-radius: 50%; margin-top: 20px;">
+    <main>
+        <article>
+            <h2 id="about me" style="font-family: 'Science Gothic', sans-serif;">About Me</h2>
+            <p>Hi, I'm Augustine! I'm a web developer and I love creating interactive 
+                <br> websites. I enjoy solving problems and learning new technologies. I'm always
+                <br> looking for ways to improve my skills and stay up-to-date with the latest
+                <br> trends in web development. I'm passionate about creating user-friendly and
+                <br> visually appealing websites. I used to work as a graphic designer before
+                <br> transitioning to web development.
+            </p>
+            <section id="my skills">
+                <h3 style="font-family: 'Science Gothic', sans-serif;">My Skills</h3>
+                <ul>
+                    <li style="display: inline-block; margin: 0 10px;">HTML</li>
+                    <li style="display: inline-block; margin: 0 10px;">CSS</li>
+                    <li style="display: inline-block; margin: 0 10px;">JavaScript</li>
+                    <li style="display: inline-block; margin: 0 10px;">Adobe Photoshop</li>
+                    <li style="display: inline-block; margin: 0 10px;">Adobe Illustrator</li>
+                </ul>
+            </section>
+            <section id="my interests">
+                <h3 style="font-family: 'Science Gothic', sans-serif;">My Interests</h3>
+                <ul>
+                    <li style="display: inline-block; margin: 0 10px;">Web Development</li>
+                    <li style="display: inline-block; margin: 0 10px;">Graphic Design</li>
+                    <li style="display: inline-block; margin: 0 10px;">UI/UX Design</li>
+                    <li style="display: inline-block; margin: 0 10px;">Problem Solving</li>
+                </ul>
+            </section>
+            <a href="https://www.facebook.com/profile.php?id=61589207414876" target="_blank" title="Connect with me on Facebook" style="display: block; text-align: center; margin-top: 20px;">Connect with me on Facebook</a>
+            <a href="https://github.com/augustineiroba" target="_blank" title="Lets head to Github" style="display: block; text-align: center; margin-top: 10px;">Connect with me on Github</a>
+            <form action="/Day 2 Assignment/" method="post" style="margin-top: 20px;">
+                <p>
+                    <label for="email" style="display: block; margin-bottom: 5px;">Your Email:</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" style="width: 80%; padding: 10px; font-family: 'Roboto Slab', serif;">
+                </p>
+                <p>
+                    <label for="message" style="display: block; margin-bottom: 5px;">Send me a message:</label>
+                    <textarea id="message" name="message" rows="4" cols="50" placeholder="Type your message here..." style="width: 80%; padding: 10px; font-family: 'Roboto Slab', serif;"></textarea>
+                    <br>
+                    <input type="submit" value="Send Message" style="margin-top: 10px; padding: 10px 20px; font-family: 'Roboto Slab', serif;">
+                </p>
+            </form>
+        </article>
+        <section id="contact" style="padding: 20px; background-color: #f0f0f0; margin-top: 20px;">
+            <h2 style="font-family: 'Science Gothic', sans-serif;">Contact Me</h2>
+            <p>Email: <a href="mailto:augustineiroba@gmail.com">augustineiroba@gmail.com</a></p>
+        </section>
+    </main>
+    <footer style="text-align: center; padding: 20px; background-color: #2e2e2e; font-family: 'Roboto Slab', serif; color: #ffffff;">
+        <p>&copy; 2024 Augustine. All rights reserved.</p>
+    </footer>
 </body>
 </html>
